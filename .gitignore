@@ -1,0 +1,6 @@
+# General
+.DS_Store
+Thumbs.db
+
+# Node.js dependencies (if ever used)
+node_modules/
